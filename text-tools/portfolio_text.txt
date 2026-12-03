@@ -300,8 +300,8 @@ EN	<span class="lab">The payoff</span>Over two years the call paid off: indicati
 KO	<span class="lab">결실</span>판단은 2년 뒤 성과로 돌아왔다. 심평원 제출 자료를 직접 써서 적응증 확대 승인(2024)과 급여 확대(2025)를 받아냈고, 약가와 수익성도 지켰다.
 
 [075]
-EN	<span class="lab">The same pillar, at BI</span>The value-and-access instinct recurs on MASLD/MASH: an evidence-gap analysis feeding an ICER-report advisory board (Dec 2025) that aligned stakeholders on Korea's epidemiology and HEOR gaps, setting the reimbursement value story before launch, this time by building the case, not trading reimbursement scope.
-KO	<span class="lab">같은 필러, BI에서</span>같은 value·access 감각은 MASLD/MASH에서도 이어진다. evidence-gap analysis를 ICER 리포트 기반 ABM(2025.12)으로 연결해 한국의 역학·HEOR 근거 공백에 대해 stakeholder를 정렬했고, 런칭 전에 급여 가치 서사를 세웠다. 다만 이번엔 급여 범위를 맞바꾸는 대신 근거를 쌓아 올리는 쪽이었다.
+EN	<span class="lab">The same pillar, at BI</span>The value-and-access instinct recurs on MASLD/MASH: an evidence-gap analysis fed an ICER-report advisory board (Dec 2025), where I discussed Korea's epidemiology and HEOR evidence gaps with clinical experts and laid a starting point for the story of securing reimbursement value in a new-drug launch, this time by building the case, not trading reimbursement scope.
+KO	<span class="lab">같은 필러, BI에서</span>같은 value·access 감각은 MASLD/MASH에서도 이어진다. evidence-gap analysis를 ICER 리포트 기반 ABM(2025.12)으로 연결했다. 한국의 역학·HEOR 근거 공백에 대해 임상 전문가들과 논의해 신약 런칭 과정에서의 급여 가치 확보 서사의 시작점을 마련했다. 다만 이번엔 급여 범위를 맞바꾸는 대신 근거를 쌓아 올리는 쪽이었다.
 
 [076]
 EN	Strategic ABM &middot; indication-expansion prioritization
@@ -408,12 +408,12 @@ EN	original congress (ADA) → KR plenary
 KO	original congress(ADA)에서 국내 Plenary까지
 
 [102]
-EN	<span class="lab">The moment</span>Early one Monday, Boehringer Ingelheim's MASLD data was presented at its original congress (ADA). Roughly 100 hours later came its encore, a (non-sponsored) plenary of The Liver Week, an abstract selected for plenary and the only session in that block.
-KO	<span class="lab">순간</span>어느 월요일 이른 아침, Boehringer Ingelheim의 MASLD 데이터가 original congress인 ADA에서 발표됐고, 약 100시간 뒤 The Liver Week의 비후원 Plenary에서 그 encore가 이어졌다. Plenary로 뽑힌 초록이었고, 그 시간대의 유일한 세션이었다.
+EN	<span class="lab">The moment</span>Early one Monday, Boehringer Ingelheim's MASLD data was presented at its original congress (ADA). Roughly 100 hours later I had the honor of presenting its encore myself at an official plenary session of The Liver Week, an abstract selected for plenary and the only session in that block.
+KO	<span class="lab">순간</span>어느 월요일 이른 아침, Boehringer Ingelheim의 MASLD 데이터가 original congress인 ADA에서 발표됐다. 약 100시간 뒤 The Liver Week의 정식 plenary 세션에서 직접 그 encore presentation을 발표하는 영광을 얻었다. Plenary로 뽑힌 초록이었고 그 시간대의 유일한 세션이었다.
 
 [103]
-EN	<span class="lab">The strategy</span>Before approval there is no marketing, so pre-launch activity rests on the medical and scientific team. Reframed as a model: encore abstracts over costly satellite symposia. In 2026 that meant 16 non-sponsored presentations across six Korea-based congresses (10 oral, 6 posters). With no Korean PI on the key data, most were delivered by Medical Affairs itself, which takes presenter-level scientific competency; so I built that into the team, and MSLs now take the podium with their own posters and orals.
-KO	<span class="lab">전략</span>허가 전에는 마케팅이 없으니 pre-launch 활동은 결국 메디컬·과학팀에 달려 있고, 이걸 하나의 모델로 정리했다. 비싼 satellite symposium 대신 encore 초록. 2026년 한 해 한국 소재 여섯 학회에서 비후원 발표 16건(구연 10, 포스터 6)이 나왔다. 핵심 데이터에 한국 PI가 없으니 발표 대부분을 의학부가 직접 맡았는데 그러려면 연자 수준의 과학적 competency가 있어야 한다. 그래서 그 역량을 팀 안에서 길렀고 이제는 MSL도 자기 포스터와 구연을 들고 연단에 선다.
+EN	<span class="lab">The strategy</span>Before approval there is no marketing, so pre-launch activity rests on the medical and scientific team. Reframed as a model: encore abstracts over costly satellite symposia. In 2026 that meant 16 non-sponsored presentations across six Korea-based congresses (10 oral, 6 posters). With no Korean PI on the key data, most were delivered by Medical Affairs itself, which takes presenter-level scientific competency. That competency, which I was trained and educated in as a clinician, was just as necessary for my team. Having them function as scientific peers matters greatly for Medical Affairs to find its core value. The MSLs on my team now go to congresses with data to present and talk with clinical investigators as peers.
+KO	<span class="lab">전략</span>허가 전에는 마케팅이 없으니 pre-launch 활동은 결국 메디컬·과학팀에 달려 있고, 이걸 하나의 모델로 정리했다. 비싼 satellite symposium 대신 encore 초록. 2026년 한 해 한국 소재 여섯 학회에서 비후원 발표 16건(구연 10, 포스터 6)이 나왔다. 핵심 데이터에 한국 PI가 없으니 발표 대부분을 의학부가 직접 맡았는데 그러려면 연자 수준의 과학적 competency가 있어야 한다. 내가 임상 의사로서 훈련받고 교육받은 그 역량은, 나의 팀원에게도 꼭 필요했다. 그렇게 그들로 하여금 Scientific peer로서 기능하게 하는 것은 의학부의 본연의 가치를 찾는 데 무척이나 중요하다. 이제 우리 팀 MSL들은 발표할 데이터를 들고 학회를 찾아 임상 연구자들과 동료로서 소통한다.
 
 [104]
 EN	<span class="lab">Why HQ collaboration mattered</span>This runs on close headquarters collaboration, not just forwarding data, but pre-coordinating with the academic society, and because HQ will not stage a presentation like this without a principal investigator. Here the study had no Korean PI, which is exactly what made this route possible; a PI would have made it harder, not easier.
@@ -625,7 +625,7 @@ KO	진료, 응급체계, 그리고 팬데믹 전략
 
 [156]
 EN	In a rural, medically-underserved county: pediatric physician, chief of the emergency room and the emergency-care system, and the region's pandemic-response lead. Through COVID-19 the ER <em>never shut down once</em>; advised on regional quarantine policy from the local COVID-19 committee, and joined national KDCA meetings of public-health-center directors. The job was as much regional health policy and stakeholder work, connecting the county, the local committee, and KDCA, as it was medicine.
-KO	의료 취약지에서 소아과 주치의로 진료하면서 응급실과 지역 응급의료체계를 함께 맡았고, 팬데믹 대응 전략도 이끌었다. 팬데믹 내내 응급실은 <em>한 번도 문을 닫지 않았다</em>. 지역 방역 정책에 자문했고, 질병청(KDCA)의 전국 보건소장·보건의료원장 회의에도 참여했다. 돌아보면 진료만큼이나 군과 지역 위원회, 질병청 사이를 잇는 지역 보건정책·stakeholder 일이 컸다.
+KO	의료 취약지에서 소아과 주치의로 진료하면서 응급실과 지역 응급의료체계를 함께 맡았고, 팬데믹 대응 전략도 이끌었다. 팬데믹 내내 응급실은 <em>한 번도 문을 닫지 않았다</em>. 지역 방역 정책에 자문했고, 질병청(KDCA)의 전국 보건소장·보건의료원장 회의에도 참여했다. 돌아보면 진료만큼이나 군과 지역 위원회, 질병청 사이를 잇는 지역 보건정책·stakeholder 일이 주 업무였다.
 
 [157]
 EN	Watching the WHO, KDCA, and Johns Hopkins COVID dashboards daily showed how much macro-level data visualization shaped decisions, and raised the question of why nothing similar existed for metabolic disease. That question later became K-Health Pulse, and led to a Johns Hopkins MPH.
@@ -644,8 +644,8 @@ EN	MSD, medical affairs across specialty care
 KO	MSD, 스페셜티 전반의 메디컬 어페어즈
 
 [161]
-EN	Across specialty infectious disease, hematology, and rare disease, as an individual contributor, with no MSL team, the work leaned on medical, access, and government-affairs strategy. For a COVID-19 oral antiviral with no sales force, market share went <em>from single digits to roughly half</em> by the end of 2023.
-KO	감염과 혈액, 희귀질환에 걸쳐 MSL 조직 없이 단독으로 일했고, 메디컬과 market access, 대관이 주된 수단이었다. 영업조직이 없던 COVID-19 경구 항바이러스제는 2022년 한 자릿수였던 점유율이 2023년 말 약 절반까지 올랐다.
+EN	Across specialty infectious disease, hematology, and rare disease, as an individual contributor, with no MSL team, the work leaned on medical, access, and government-affairs strategy. A COVID-19 oral antiviral with no sales force was grown through medical, access, and government affairs alone. Along the way, conveying the latest findings of fast-moving clinical research in a form that fit Korean practice mattered a great deal, so whether they were reflected in policy depended on the capability of Medical Affairs. Market share went <em>from single digits to roughly half</em> between 2022 and the end of 2023.
+KO	감염과 혈액, 희귀질환에 걸쳐 MSL 조직 없이 단독으로 일했고, 메디컬과 market access, 대관이 주된 수단이었다. 영업조직이 없던 COVID-19 경구 항바이러스제를 메디컬과 market access, 대관만으로 키웠다. 그 과정에서 빠르게 변화하는 임상 연구의 최신 내용을 한국의 현실에 맞추어 전달하는 역할이 무척이나 중요했고, 따라서 의학부의 역량에 따라 정책에의 반영 여부가 결정되었다. 점유율은 2022년 한 자릿수에서 2023년 말 약 절반까지 올랐다.
 
 [162]
 EN	Won reimbursement for a new-class antibiotic by making the clinical and public-health case, the first drug reimbursed under Korea's expanded essential-antibiotic exemption. On an HSCT CMV prophylaxis, made a deliberate trade-off to protect price and landed both the indication expansion and its reimbursement, writing the submissions myself. In 2024, set up the affiliate's first structured AI effort as KR AI Tribe Lead.
